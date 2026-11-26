@@ -1,0 +1,6 @@
+{
+  "name": "Red Bull — Beyond the Ordinary",
+  "description": "An interactive 3D digital brand showcase, product showroom, motorsports engineering experience, and global sports universe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
